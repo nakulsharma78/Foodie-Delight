@@ -1,0 +1,27 @@
+.map {
+    height: 760px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+}
+
+html {
+    background-color: black;
+    height: 100%; 
+}
+
+.map h3 {
+    color: white;
+    margin: 0; 
+}
+
+iframe {
+    padding: 10px;
+    width: 80%; 
+    height: 80%; 
+    border: none; 
+}
